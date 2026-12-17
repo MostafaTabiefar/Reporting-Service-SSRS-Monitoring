@@ -8,7 +8,7 @@
 
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/dashboard)
 [![SSRS](https://img.shields.io/badge/SSRS-Reporting%20Services-CC2927?logo=microsoftsqlserver&logoColor=white)](https://learn.microsoft.com/sql/reporting-services/)
-[![T-SQL](https://img.shields.io/badge/T--SQL-5%20queries-CC2927?logo=microsoftsqlserver&logoColor=white)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/queries)
+[![T-SQL](https://img.shields.io/badge/T--SQL-20%20queries-CC2927?logo=microsoftsqlserver&logoColor=white)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/queries)
 [![Version](https://img.shields.io/badge/version-1.01-1E88E5)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/dashboard)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -109,6 +109,26 @@ SQL Server Reporting Services (SSRS) همه‌ی اجراهای گزارش، Sub
 | [Unused reports](queries/unused-reports.sql) | کدام گزارش‌ها در *N* روز اخیر اجرا نشده‌اند؟ |
 | [User access](queries/user-access.sql) | چه کسی به هر آیتم دسترسی دارد و آخرین بار کی آن را اجرا کرده؟ |
 | [Execution log retention](queries/execution-log-retention.sql) | سرور چند روز تاریخچه نگه می‌دارد؟ |
+
+**برای DBA** (از بررسی سلامت سرور شروع کنید):
+
+| کوئری | پاسخ به |
+|---|---|
+| [Server health check](queries/server-health-check.sql) | الان چه مشکلی روی سرور گزارش وجود دارد؟ |
+| [Running now](queries/running-now.sql) | کدام گزارش‌ها در حال اجرا هستند و آیا صف Subscriptionها گیر کرده؟ |
+| [Failed executions](queries/failed-executions.sql) | چه چیزی، برای چه کسی و چرا خطا می‌دهد؟ |
+| [E-mail failed jobs](queries/email-failed-jobs.sql) | چطور Jobهای خطاخورده‌ی SQL Agent و Subscriptionهای ناموفق را در یک ایمیل دریافت کنم؟ |
+| [Subscriptions and Agent jobs](queries/subscription-schedules.sql) | هر Job در SQL Agent مربوط به کدام گزارش است و چرا اجرا نشده؟ |
+| [Orphaned Agent jobs](queries/orphaned-agent-jobs.sql) | کدام Jobهای Report Server در SQL Agent بی‌صاحب مانده‌اند و قابل حذف‌اند؟ |
+| [Peak load](queries/peak-load.sql) | سرور چه ساعت‌هایی شلوغ‌تر است و بهترین زمان نگهداری کی است؟ |
+| [Catalog storage](queries/catalog-storage.sql) | چرا دیتابیس Report Server بزرگ شده؟ |
+| [Permission audit](queries/permission-audit.sql) | چه کسانی ادمین‌اند و چه چیزهایی برای `Everyone` باز است؟ |
+| [Recent changes](queries/recent-changes.sql) | قبل از شروع مشکل چه چیزی تغییر کرده؟ |
+| [Data sources](queries/data-sources.sql) | هر گزارش از کدام Data Source استفاده می‌کند و کدام ارجاع‌ها خراب‌اند؟ |
+| [Slow datasets](queries/slow-datasets.sql) | کدام Dataset باعث کندی گزارش است؟ |
+| [Performance regression](queries/performance-regression.sql) | کدام گزارش‌ها نسبت به قبل کندتر شده‌اند؟ |
+| [Cache candidates](queries/cache-candidates.sql) | کدام گزارش‌ها بهتر است Cache شوند؟ |
+| [Heavy exports](queries/heavy-exports.sql) | چه کسانی از گزارش‌ها به‌عنوان منبع داده خروجی می‌گیرند؟ |
 
 ## پرسش‌های متداول
 
