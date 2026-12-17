@@ -8,7 +8,7 @@
 
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/dashboard)
 [![SSRS](https://img.shields.io/badge/SSRS-Reporting%20Services-CC2927?logo=microsoftsqlserver&logoColor=white)](https://learn.microsoft.com/sql/reporting-services/)
-[![T-SQL](https://img.shields.io/badge/T--SQL-20%20queries-CC2927?logo=microsoftsqlserver&logoColor=white)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/queries)
+[![T-SQL](https://img.shields.io/badge/T--SQL-21%20queries-CC2927?logo=microsoftsqlserver&logoColor=white)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/queries)
 [![Version](https://img.shields.io/badge/version-1.01-1E88E5)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/dashboard)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -118,6 +118,7 @@ SQL Server Reporting Services (SSRS) همه‌ی اجراهای گزارش، Sub
 | [Running now](queries/running-now.sql) | کدام گزارش‌ها در حال اجرا هستند و آیا صف Subscriptionها گیر کرده؟ |
 | [Failed executions](queries/failed-executions.sql) | چه چیزی، برای چه کسی و چرا خطا می‌دهد؟ |
 | [E-mail failed jobs](queries/email-failed-jobs.sql) | چطور Jobهای خطاخورده‌ی SQL Agent و Subscriptionهای ناموفق را در یک ایمیل دریافت کنم؟ |
+| [Create the e-mail job](queries/create-email-job.sql) | چطور این ایمیل هر ساعت به‌صورت خودکار ارسال شود؟ |
 | [Subscriptions and Agent jobs](queries/subscription-schedules.sql) | هر Job در SQL Agent مربوط به کدام گزارش است و چرا اجرا نشده؟ |
 | [Orphaned Agent jobs](queries/orphaned-agent-jobs.sql) | کدام Jobهای Report Server در SQL Agent بی‌صاحب مانده‌اند و قابل حذف‌اند؟ |
 | [Peak load](queries/peak-load.sql) | سرور چه ساعت‌هایی شلوغ‌تر است و بهترین زمان نگهداری کی است؟ |

@@ -6,7 +6,7 @@
 
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/dashboard)
 [![SSRS](https://img.shields.io/badge/SSRS-Reporting%20Services-CC2927?logo=microsoftsqlserver&logoColor=white)](https://learn.microsoft.com/sql/reporting-services/)
-[![T-SQL](https://img.shields.io/badge/T--SQL-20%20queries-CC2927?logo=microsoftsqlserver&logoColor=white)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/queries)
+[![T-SQL](https://img.shields.io/badge/T--SQL-21%20queries-CC2927?logo=microsoftsqlserver&logoColor=white)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/queries)
 [![Version](https://img.shields.io/badge/version-1.01-1E88E5)](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring/tree/main/dashboard)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -129,6 +129,7 @@ stand-alone T-SQL you can run in SSMS against the `ReportServer` database:
 | [Running now](queries/running-now.sql) | Which reports are running, and is the subscription queue stuck? |
 | [Failed executions](queries/failed-executions.sql) | What fails, for whom, and why? |
 | [E-mail failed jobs](queries/email-failed-jobs.sql) | Can I get one e-mail with every failed SQL Agent job, and with the failed subscriptions and cache refresh plans? |
+| [Create the e-mail job](queries/create-email-job.sql) | How do I get that e-mail automatically every hour? |
 | [Subscriptions and Agent jobs](queries/subscription-schedules.sql) | Which SQL Agent job belongs to which report, and why did it not run? |
 | [Orphaned Agent jobs](queries/orphaned-agent-jobs.sql) | Which Report Server jobs can be removed from SQL Agent? |
 | [Peak load](queries/peak-load.sql) | When is the server busiest, and when is the best maintenance window? |
