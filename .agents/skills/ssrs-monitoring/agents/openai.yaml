@@ -1,0 +1,4 @@
+interface:
+  display_name: "SSRS Monitoring"
+  short_description: "Diagnose SSRS executions, exports and subscriptions"
+  default_prompt: "Use $ssrs-monitoring to distinguish slow datasets from expensive exports for this report over the selected period."
